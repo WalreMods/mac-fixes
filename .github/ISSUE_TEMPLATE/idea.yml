@@ -1,0 +1,6 @@
+name: I have an idea
+description: Suggest something to fix or add
+body:
+  - type: textarea
+    attributes: { label: What should it do? }
+    validations: { required: true }
