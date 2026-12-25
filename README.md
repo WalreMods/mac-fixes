@@ -39,10 +39,18 @@ Press **Command + comma**, or go to Options > Controls > Mouse Settings > Mac Fi
 
 It is made of Minecraft's own buttons, font and items, so it changes with your resource pack.
 
+## Download
+
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mac-fixes)
+- [Modrinth](https://modrinth.com/mod/mac-fixes)
+- [GitHub Releases](https://github.com/WalreMods/mac-fixes/releases)
+
+CurseForge and Modrinth are still reviewing the mod, so those two pages may not open yet.
+
 ## Install
 
 1. Install [Fabric](https://fabricmc.net/use/installer/). [Fabric API](https://modrinth.com/mod/fabric-api) is recommended.
-2. Download the `.jar` from **Releases** on this page.
+2. Download the `.jar` from one of the pages above.
 3. Put it in your `mods` folder.
 
 ## Servers
