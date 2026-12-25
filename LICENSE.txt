@@ -1,0 +1,5 @@
+Mac Fixes - All Rights Reserved
+
+You may download and use this mod, include it in modpacks that link to its official page, and use the classes in
+the package "macfixes.api" to make your own mod work with it. You may not copy, modify, re-upload or sell this
+mod or its code without permission from its author.
